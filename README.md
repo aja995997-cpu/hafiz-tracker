@@ -57,4 +57,3 @@ Aplikasi berbasis web sederhana dan ringan untuk membantu memantau progres hafal
 ---
 
 **Dibuat dengan ❤️ untuk membantu para penghafal Al-Qur'an.**
-```
